@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MECON - Modern Engineering & Contracting</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">MECON</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#hse">HSE</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </div>
+  </header>
+
+ <!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-overlay">
+    <div class="hero-content animate-fade">
+      <h1>Modern Electric Contractors</h1>
+      <p class="tagline"> Powering innovation, safety, and sustainability with reliable electrical solutions for businesses and communities.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-media animate-fade">
+        <!-- put an about image at images/about.jpg -->
+        <img src="images/about.jpg" alt="MECON team or site" />
+      </div>
+
+      <div class="about-content animate-up">
+        <h2>About MECON</h2>
+        <p>
+          MECON (Modern Electric Contractors) is a professional company website showcasing electrical and mechanical contracting services. 
+          The site highlights our commitment to delivering safe, reliable, and innovative solutions, including electrical installations, 
+          power system maintenance, energy efficiency projects, and sustainable engineering services. With a clean design and smooth 
+          animations, clients can easily explore our services, values, and contact options.
+        </p>
+        
+
+        <div class="about-meta">
+          <div class="stat">
+            <span class="num" data-target="15">0</span>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat">
+            <span class="num" data-target="120">0</span>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="stat">
+            <span class="num" data-target="60">0</span>
+            <p>Active Clients</p>
+          </div>
+        </div>
+
+        <a class="btn" href="#contact">Request a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+<section class="services section" id="services">
+  <div class="container">
+    <h2 class="section-title animate-up">Our Services</h2>
+    <div class="service-grid">
+      
+      <!-- Electrical Works -->
+      <div class="service-card animate-up">
+        <img src="images/lv.jpg" alt="Electrical Works">
+        <h3>Electrical Works</h3>
+        <p>
+          We specialize in Low Voltage (LV) and Medium Voltage (MV) power installations,
+          providing complete electrical solutions for residential, commercial, and industrial projects.
+          Our services include wiring, panel installations, lighting systems, power distribution, 
+          and maintenance — all designed to meet the highest safety and efficiency standards.
+        </p>
+      </div>
+
+      <!-- Mechanical Works -->
+      <div class="service-card animate-up">
+        <img src="images/plu.webp" alt="Mechanical Works">
+        <h3>Mechanical Works</h3>
+        <p>
+          Our mechanical engineering services cover a wide range of essential systems including 
+          air-conditioning (HVAC), plumbing, and fire suppression. We ensure every installation 
+          is durable, energy-efficient, and compliant with international safety standards, 
+          keeping your spaces comfortable, functional, and secure.
+        </p>
+      </div>
+
+      <!-- Solar Solutions -->
+      <div class="service-card animate-up">
+        <img src="images/sol.jpg" alt="Solar Solutions">
+        <h3>Solar Solutions</h3>
+        <p>
+          We deliver sustainable and eco-friendly solar energy systems tailored to your needs. 
+          From residential rooftop installations to large-scale solar power plants, our solutions 
+          are designed to reduce energy costs, minimize environmental impact, and provide long-term 
+          reliability for a cleaner and greener future.
+        </p>
+      </div>
+      <div class="service-card animate-up">
+        <img src="images/air.webp" alt="Air-conditioning">
+        <h3>Air-conditioning & Ventilation</h3>
+        <p>
+          MECON’s HVAC team devotes much time throughout the project to ensure correct engineering, design and installation of the HVAC systems. From Split units to VRV units and exhaust systems to treated fresh air. We note every activity in every room and estimate the required loads on that basis.
+
+ 
+
+In today’s smart buildings we integrate the HVAC system with the fire system with occupancy sensors and timers to ensure the most comfortable indoor environment while ensuring efficient energy consumption simultaneously.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Projects Section -->
+<section class="projects section" id="projects">
+  <div class="container">
+    <h2 class="section-title animate-up">Completed & Ongoing Projects</h2>
+    <div class="projects-grid">
+
+      <!-- Sample Card -->
+      <div class="project-card animate-fade">
+        <img src="images/cop.webp" alt="Commercial Complex" />
+        <div class="overlay">
+          <h3>Commercial Complex</h3>
+          <p>Full electrical and MEP integration for a premium business center.</p>
+        </div>
+      </div>
+
+      <div class="project-card animate-fade">
+        <img src="images/ho.png" alt="Hospital Facility" />
+        <div class="overlay">
+          <h3>Hospital Facility</h3>
+          <p>State-of-the-art HVAC, energy-efficient lighting, and critical MEP infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="project-card animate-fade">
+        <img src="images/so.jpg" alt="Solar Power Plant" />
+        <div class="overlay">
+          <h3>Solar Power Plant</h3>
+          <p>Large-scale solar energy installation supporting green sustainability goals.</p>
+        </div>
+      </div>
+
+    </div>
+    <div class="projects-cta animate-up">
+      <a href="#contact" class="btn">View More & Request Company Profile</a>
+    </div>
+  </div>
+</section>
+<!-- Call to Action -->
+<section class="cta-banner">
+  <div class="container">
+    <h2 class="animate-up">Ready to Power Your Next Project?</h2>
+    <p class="animate-up">From electrical installations to sustainable solar solutions, MECON delivers reliable, safe, and innovative engineering services tailored to your needs.</p>
+    <a href="#contact" class="btn animate-up">Contact Us Today</a>
+  </div>
+</section>
+
+  <!-- Why Choose Us -->
+<section class="why-choose section" id="why-choose">
+  <div class="container">
+    <h2 class="section-title animate-up">Why Choose MECON</h2>
+    <div class="choose-grid">
+      <div class="choose-card animate-up">
+        <i class="fas fa-hard-hat"></i>
+        <h3>Experienced Professionals</h3>
+        <p>With over 15 years in the industry, our certified engineers and technicians deliver projects that exceed expectations.</p>
+      </div>
+      <div class="choose-card animate-up">
+        <i class="fas fa-bolt"></i>
+        <h3>Quality & Safety</h3>
+        <p>We prioritize top-notch quality and adhere to strict safety standards in every project we undertake.</p>
+      </div>
+      <div class="choose-card animate-up">
+        <i class="fas fa-clock"></i>
+        <h3>On-Time Delivery</h3>
+        <p>We respect deadlines and ensure timely project completion without compromising quality.</p>
+      </div>
+      <div class="choose-card animate-up">
+        <i class="fas fa-solar-panel"></i>
+        <h3>Innovative Solutions</h3>
+        <p>From renewable energy to modern engineering practices, we offer innovative and sustainable solutions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <h2 class="section-title animate-up">What Our Clients Say</h2>
+    <div class="testimonials-grid">
+
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card animate-up">
+        <p>"MECON provided outstanding electrical installation for our factory. Their professionalism and timely delivery exceeded our expectations."</p>
+        <h3>Hailey.k, Factory Owner</h3>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card animate-up">
+        <p>"The solar solutions installed by MECON have reduced our energy costs and improved sustainability. Highly recommended!"</p>
+        <h3> Sarah L., Business Manager</h3>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card animate-up">
+        <p>"Reliable, innovative, and safety-first. MECON is our go-to contractor for all mechanical and electrical works."</p>
+        <h3> Eng. Shelia.k, Project Engineer</h3>
+      </div>
+    </div>
+</section>
+
+
+  <!-- HSE -->
+  <section class="hse section" id="hse">
+    <div class="container">
+      <h2 class="section-title animate-up">Health, Safety & Environment</h2>
+      <p class="animate-fade">
+        MECON is committed to maintaining the highest standards of health, safety, and environmental responsibility.
+        Our teams are trained to implement strict safety measures, ensuring well-being on every project site.
+      </p>
+    </div>
+  </section>
+  <!-- Contact Section -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <h2 class="section-title animate-up">Contact Us</h2>
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info animate-fade">
+        <h3>Get in Touch</h3>
+        <p>Email: <a href="mailto:info@mecon.com">info@mecon.com</a></p>
+        <p>Phone: +966 5 1234 5678</p>
+        <p>Location: Riyadh, Saudi Arabia</p>
+      </div>
+
+    
+      <form class="contact-form animate-up">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<!-- Newsletter -->
+<section class="newsletter section">
+  <div class="container">
+    <h2 class="section-title animate-up">Stay Updated</h2>
+    <p class="animate-up">Subscribe to our newsletter and get the latest updates on our projects, innovations, and services.</p>
+    <form class="newsletter-form animate-up">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Email: info@mecon.com | Phone: +966 5 1234 5678</p>
+      <p>© 2025 MECON. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+  
